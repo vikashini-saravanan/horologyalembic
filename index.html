@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111714">
+  <title>Horology &amp; Alembic — The Last Escapement</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="wordmark" href="#" aria-label="Horology and Alembic home">
+        <span class="brand-mark" aria-hidden="true">H<span>·</span>A</span>
+        <span class="brand-name">HOROLOGY <i>&amp;</i> ALEMBIC</span>
+      </a>
+      <div class="chapter"><span class="chapter-dot"></span> FIELD NOTES <b id="chapterNumber">NO. 01 / 10</b></div>
+      <button class="sound-button" id="restartButton" type="button" aria-label="Restart campaign" hidden>
+        <span aria-hidden="true">↻</span> RESTART
+      </button>
+    </header>
+
+    <section class="front-page" id="frontPage" aria-label="Game introduction and manual">
+      <div class="front-hero">
+        <div class="front-copy">
+          <div class="eyebrow"><span class="chapter-dot"></span> A TEN-CHAMBER CLOCKWORK FABLE</div>
+          <h1>The Last<br><em>Escapement</em></h1>
+          <p class="front-intro">The tower has forgotten its hour. Travel through ten brassbound chambers, recover the lost cogs, and wake the alembic before nightfall.</p>
+          <button class="play-button" id="playButton" type="button">
+            <span class="play-icon" aria-hidden="true">▶</span> BEGIN THE EXPERIMENT <span class="play-arrow" aria-hidden="true">→</span>
+          </button>
+          <div class="campaign-note"><span class="note-rule"></span> 10 LEVELS <i>·</i> ONE RESTORED HOUR</div>
+        </div>
+        <div class="front-art" aria-hidden="true">
+          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+          <div class="art-center">H<span>·</span>A</div>
+          <div class="art-gear gear-large">✳</div><div class="art-gear gear-small">✳</div>
+          <div class="art-caption">TEMPUS<br><span>ET</span><br>TRANSMUTATIO</div>
+          <div class="art-stars">· &nbsp; ✦ &nbsp; · &nbsp; ✧</div>
+        </div>
+      </div>
+      <div class="manual-grid">
+        <article class="manual-card">
+          <div class="panel-label">THE FIELD MANUAL <span>01 — 04</span></div>
+          <h2>Three rules for a careful hand.</h2>
+          <div class="manual-rule"><span>01</span><div><strong>Move through the chamber</strong><small>Use A / D or the arrow keys. On touch screens, use the on-screen arrows.</small></div></div>
+          <div class="manual-rule"><span>02</span><div><strong>Jump for every brass cog</strong><small>Press SPACE, W, or ↑. Gather all three cogs in each chamber.</small></div></div>
+          <div class="manual-rule"><span>03</span><div><strong>Reach the glowing alembic</strong><small>Watch for wandering embers. Each strike costs five seconds.</small></div></div>
+          <div class="manual-rule"><span>04</span><div><strong>Need another attempt?</strong><small>Press R to restart the current chamber.</small></div></div>
+        </article>
+        <article class="levels-card">
+          <div class="panel-label">THE ASCENT <span>10 CHAMBERS</span></div>
+          <p>Every chamber brings a new arrangement, more wandering embers, and less time before nightfall.</p>
+          <div class="level-stamps" aria-label="Ten levels in the campaign">
+            <span>01</span><span>02</span><span>03</span><span>04</span><span>05</span>
+            <span>06</span><span>07</span><span>08</span><span>09</span><span>10</span>
+          </div>
+          <div class="level-key"><span class="chapter-dot"></span> THREE COGS <i>+</i> ONE ALEMBIC <i>=</i> NEXT LEVEL</div>
+        </article>
+      </div>
+    </section>
+
+    <section class="game-layout" id="gameLayout" aria-label="The Last Escapement game" hidden>
+      <aside class="side-panel">
+        <div class="eyebrow">A CLOCKWORK FABLE</div>
+        <h1>The Last<br><em>Escapement</em></h1>
+        <p class="intro">The tower has forgotten its hour. Gather the lost cogs and wake the alembic before the night runs out.</p>
+
+        <div class="mission">
+          <div class="panel-label">YOUR EXPERIMENT</div>
+          <div class="objective">
+            <span class="objective-icon" aria-hidden="true">✳</span>
+            <div><strong>Restore the mechanism</strong><small>Collect every brass cog</small></div>
+          </div>
+          <div class="objective">
+            <span class="objective-icon flask" aria-hidden="true">♧</span>
+            <div><strong>Reach the alembic</strong><small>Don't let the ember touch you</small></div>
+          </div>
+        </div>
+
+        <div class="inventory">
+          <div class="panel-label">RECOVERED COGS <span id="cogCount">00 / 03</span></div>
+          <div class="cog-slots" aria-label="Cog collection progress">
+            <span class="cog-slot" id="slot0">✳</span>
+            <span class="cog-slot" id="slot1">✳</span>
+            <span class="cog-slot" id="slot2">✳</span>
+          </div>
+        </div>
+
+        <div class="controls">
+          <div class="panel-label">FIELD CONTROLS</div>
+          <div class="control-row"><span class="key-group"><kbd>A</kbd><kbd>D</kbd></span><span>Move</span></div>
+          <div class="control-row"><span class="key-group"><kbd>←</kbd><kbd>→</kbd></span><span>Move</span></div>
+          <div class="control-row"><span class="key-group"><kbd>SPACE</kbd></span><span>Jump</span></div>
+          <div class="control-row"><span class="key-group"><kbd>R</kbd></span><span>Start over</span></div>
+        </div>
+        <div class="side-note"><span class="note-rule"></span> A careful hand outlasts a hurried clock.</div>
+      </aside>
+
+      <div class="play-column">
+        <div class="game-meta">
+          <div class="location"><span class="location-icon" aria-hidden="true">⌖</span> THE BRASSWORKS <span class="meta-divider">/</span> <span id="levelLabel">CHAMBER 01 / 10</span></div>
+          <div class="timer"><span class="timer-dot"></span><span id="timerLabel">NIGHTFALL IN</span><strong id="timer">01:30</strong></div>
+        </div>
+        <div class="canvas-wrap">
+          <canvas id="game" width="960" height="540" aria-label="Platform game. Move with A and D or arrow keys, jump with Space."></canvas>
+          <div class="toast" id="toast" role="status" aria-live="polite"></div>
+          <div class="touch-controls" aria-label="Touch controls">
+            <button type="button" data-key="left" aria-label="Move left">←</button>
+            <button type="button" data-key="jump" aria-label="Jump">↑</button>
+            <button type="button" data-key="right" aria-label="Move right">→</button>
+          </div>
+        </div>
+        <div class="bottom-bar">
+          <div class="status"><span class="status-indicator" id="statusIndicator"></span><span id="statusText">THE EXPERIMENT IS READY</span></div>
+          <div class="progress-label">A STUDY IN <span>TIME &amp; TRANSMUTATION</span></div>
+        </div>
+      </div>
+    </section>
+    <footer><span>FIELD JOURNAL OF THE OLD TOWER</span><span>VOL. I <i>·</i> THE UNWOUND AGE</span></footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
